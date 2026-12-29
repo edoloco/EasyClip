@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Easy Clip: una cámara grabando un PC</title>
+  <rect width="256" height="256" rx="56" fill="#0F7F45"/>
+  <g transform="translate(-2 -2)">
+  <!-- PC -->
+  <rect x="22" y="38" width="122" height="94" rx="14" fill="#fff"/>
+  <rect x="34" y="50" width="98" height="70" rx="5" fill="#0A5530"/>
+  <path d="M72 130h22l5 28H67z" fill="#fff"/>
+  <rect x="47" y="156" width="72" height="14" rx="7" fill="#fff"/>
+  <path d="M72 68v34l30-17z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <!-- cámara apuntando al PC -->
+  <g transform="translate(6 12) rotate(24 190 165)">
+    <path d="M146 166l-14-11v32l14-11z" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="172" cy="124" r="17" fill="#fff"/><circle cx="172" cy="124" r="6" fill="#0F7F45"/>
+    <circle cx="209" cy="124" r="17" fill="#fff"/><circle cx="209" cy="124" r="6" fill="#0F7F45"/>
+    <rect x="154" y="145" width="72" height="50" rx="11" fill="#fff"/>
+    <circle cx="171" cy="161" r="6.500" fill="#0F7F45"/>
+  </g>
+</svg>
